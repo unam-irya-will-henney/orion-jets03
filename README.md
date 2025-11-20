@@ -1,2 +1,2 @@
 # orion-jets03
-Protecto para medir movimientos propios
+Proyecto para medir movimientos propios
